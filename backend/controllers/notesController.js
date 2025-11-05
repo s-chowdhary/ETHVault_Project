@@ -18,8 +18,7 @@ exports.createNote = (req, res) => {
       id: nextId++,
       title,
       content,
-      createdAt: new Date().toISOString(),
-      updatedAt: new Date().toISOString(),
+      createdAt: new Date().toISOString()
     };
 
     notes.push(note);

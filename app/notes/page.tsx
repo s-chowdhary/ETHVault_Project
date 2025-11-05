@@ -245,7 +245,7 @@ export default function NotesPage() {
                   <CardTitle>{note.title}</CardTitle>
                   <CardDescription>
                     Created: {new Date(note.createdAt).toLocaleString()}
-                    {note.updatedAt !== note.createdAt && (
+                    {note.updatedAt !== note.createdAt && note.updatedAt && (
                       <span className="ml-2">
                         • Updated: {new Date(note.updatedAt).toLocaleString()}
                       </span>
